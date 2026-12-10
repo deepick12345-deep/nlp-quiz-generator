@@ -1,0 +1,20 @@
+{
+  "quizzes": [
+    {
+      "id": 1,
+      "topic": "Sample Topic",
+      "questions": [
+        {
+          "question": "What does NLP stand for?",
+          "options": [
+            "Natural Language Processing",
+            "Neural Logic Programming",
+            "Network Layer Protocol",
+            "Node Link Parser"
+          ],
+          "answer": "Natural Language Processing"
+        }
+      ]
+    }
+  ]
+}
